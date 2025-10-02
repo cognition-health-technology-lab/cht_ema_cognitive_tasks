@@ -1,0 +1,28 @@
+name: cht_ema_cognitive_tasks
+description: "Provides pre-built cognitive_tasks for use in ecological momentary assessment (EMA) studies."
+version: 0.0.1
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+homepage:
+
+environment:
+  sdk: ">=3.3.2 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^5.1.0
+
+flutter:
+  generate: true
+  assets:
+    - assets/lang/
+    - lib/src/core/l10n/
